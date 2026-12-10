@@ -199,6 +199,16 @@ api = "0.7"
     id = "poetry"
     patches = 2
 
+  [[metadata.dependency-constraints]]
+    constraint = "2.4.*"
+    id = "poetry"
+    patches = 2
+
+  [[metadata.dependency-constraints]]
+    constraint = "2.5.*"
+    id = "poetry"
+    patches = 2
+
 [[stacks]]
   id = "*"
 
