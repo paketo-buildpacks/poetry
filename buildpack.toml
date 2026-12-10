@@ -169,6 +169,58 @@ api = "0.7"
     uri = "https://files.pythonhosted.org/packages/d7/11/34c5b78fd2074f2a62dc76370d6a40cf91f26af9220a5e6725dba9db62b6/poetry-2.3.4.tar.gz"
     version = "2.3.4"
 
+  [[metadata.dependencies]]
+    checksum = "sha256:e547fa69196fc109ee0900e233222732b08b8732c4345252a34d68968c0498f2"
+    cpe = "cpe:2.3:a:python-poetry:poetry:2.4.2:*:*:*:*:python:*:*"
+    id = "poetry"
+    licenses = ["JSON", "MIT", "MIT-advertising", "MIT-feh"]
+    name = "Poetry"
+    purl = "pkg:generic/poetry@2.4.2?checksum=e547fa69196fc109ee0900e233222732b08b8732c4345252a34d68968c0498f2&download_url=https://files.pythonhosted.org/packages/86/6a/ffbc481326a34c0585da868e85d51a0b0ddca8adc80f43803860e87b2d43/poetry-2.4.2.tar.gz"
+    source = "https://files.pythonhosted.org/packages/86/6a/ffbc481326a34c0585da868e85d51a0b0ddca8adc80f43803860e87b2d43/poetry-2.4.2.tar.gz"
+    source-checksum = "sha256:e547fa69196fc109ee0900e233222732b08b8732c4345252a34d68968c0498f2"
+    stacks = ["*"]
+    uri = "https://files.pythonhosted.org/packages/86/6a/ffbc481326a34c0585da868e85d51a0b0ddca8adc80f43803860e87b2d43/poetry-2.4.2.tar.gz"
+    version = "2.4.2"
+
+  [[metadata.dependencies]]
+    checksum = "sha256:f5687e723512332ffe2469f81624d8c9ecbe69c16eb84889decbd85ecfc282e7"
+    cpe = "cpe:2.3:a:python-poetry:poetry:2.4.3:*:*:*:*:python:*:*"
+    id = "poetry"
+    licenses = ["JSON", "MIT", "MIT-advertising", "MIT-feh"]
+    name = "Poetry"
+    purl = "pkg:generic/poetry@2.4.3?checksum=f5687e723512332ffe2469f81624d8c9ecbe69c16eb84889decbd85ecfc282e7&download_url=https://files.pythonhosted.org/packages/50/49/04996ab642335863f7feb74fb81ddcaf633f6168d00dc0bc27da46bed539/poetry-2.4.3.tar.gz"
+    source = "https://files.pythonhosted.org/packages/50/49/04996ab642335863f7feb74fb81ddcaf633f6168d00dc0bc27da46bed539/poetry-2.4.3.tar.gz"
+    source-checksum = "sha256:f5687e723512332ffe2469f81624d8c9ecbe69c16eb84889decbd85ecfc282e7"
+    stacks = ["*"]
+    uri = "https://files.pythonhosted.org/packages/50/49/04996ab642335863f7feb74fb81ddcaf633f6168d00dc0bc27da46bed539/poetry-2.4.3.tar.gz"
+    version = "2.4.3"
+
+  [[metadata.dependencies]]
+    checksum = "sha256:131d6a565f809436918a5aafed34e7013038fc73b4f7b64640dc278f14adc4ea"
+    cpe = "cpe:2.3:a:python-poetry:poetry:2.5.2:*:*:*:*:python:*:*"
+    id = "poetry"
+    licenses = ["JSON", "MIT", "MIT-advertising", "MIT-feh"]
+    name = "Poetry"
+    purl = "pkg:generic/poetry@2.5.2?checksum=131d6a565f809436918a5aafed34e7013038fc73b4f7b64640dc278f14adc4ea&download_url=https://files.pythonhosted.org/packages/9b/42/8da80ea396ffc83f2d1d3f05ce71e5eb79847c15314267aba59c0391054b/poetry-2.5.2.tar.gz"
+    source = "https://files.pythonhosted.org/packages/9b/42/8da80ea396ffc83f2d1d3f05ce71e5eb79847c15314267aba59c0391054b/poetry-2.5.2.tar.gz"
+    source-checksum = "sha256:131d6a565f809436918a5aafed34e7013038fc73b4f7b64640dc278f14adc4ea"
+    stacks = ["*"]
+    uri = "https://files.pythonhosted.org/packages/9b/42/8da80ea396ffc83f2d1d3f05ce71e5eb79847c15314267aba59c0391054b/poetry-2.5.2.tar.gz"
+    version = "2.5.2"
+
+  [[metadata.dependencies]]
+    checksum = "sha256:8c8d5c7031bc1953d04b310152e72ad3ee2dae17bcc979a16dae4aecf38f2ee9"
+    cpe = "cpe:2.3:a:python-poetry:poetry:2.5.3:*:*:*:*:python:*:*"
+    id = "poetry"
+    licenses = ["JSON", "MIT", "MIT-advertising", "MIT-feh"]
+    name = "Poetry"
+    purl = "pkg:generic/poetry@2.5.3?checksum=8c8d5c7031bc1953d04b310152e72ad3ee2dae17bcc979a16dae4aecf38f2ee9&download_url=https://files.pythonhosted.org/packages/26/3e/f559134c8945bf22593ef76947faab4c279c51024a6f52a4ac98dd504c5f/poetry-2.5.3.tar.gz"
+    source = "https://files.pythonhosted.org/packages/26/3e/f559134c8945bf22593ef76947faab4c279c51024a6f52a4ac98dd504c5f/poetry-2.5.3.tar.gz"
+    source-checksum = "sha256:8c8d5c7031bc1953d04b310152e72ad3ee2dae17bcc979a16dae4aecf38f2ee9"
+    stacks = ["*"]
+    uri = "https://files.pythonhosted.org/packages/26/3e/f559134c8945bf22593ef76947faab4c279c51024a6f52a4ac98dd504c5f/poetry-2.5.3.tar.gz"
+    version = "2.5.3"
+
   [[metadata.dependency-constraints]]
     constraint = "1.7.*"
     id = "poetry"
